@@ -50,3 +50,10 @@
 .streak-card{background:#f4f7f2;border-color:#e5ece4;}
 .milestone-note{font-size:10px;line-height:1.65;color:var(--muted);margin:12px 2px 0;}
 @media(max-width:380px){.milestone-grid{gap:7px}.milestone-card{padding:12px 10px}.milestone-value{font-size:22px}}
+
+
+/* Accessibility and interaction polish */
+:focus-visible { outline: 3px solid rgba(183, 143, 67, .75); outline-offset: 3px; }
+button:disabled { cursor: not-allowed; opacity: .55; }
+.modal::backdrop { background: rgba(13, 24, 19, .58); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; } }
