@@ -37,3 +37,16 @@
  .field label{line-height:1.4;}
  .field input,.field select,.field textarea{font-size:16px;padding:12px;}
 }
+
+
+/* Lifetime growth dashboard */
+.milestone-panel{padding-bottom:16px;}
+.milestone-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+.milestone-card{min-width:0;padding:14px 13px;border:1px solid var(--line);border-radius:15px;background:#fafbf9;}
+.milestone-label{font-size:11px;color:var(--muted);font-weight:700;}
+.milestone-value{font-size:25px;line-height:1.25;font-weight:800;letter-spacing:-.7px;margin-top:8px;overflow-wrap:anywhere;font-variant-numeric:tabular-nums;}
+.milestone-value span{font-size:12px;color:var(--muted);font-weight:600;margin-left:4px;letter-spacing:0;}
+.milestone-foot{font-size:10px;color:var(--muted);margin-top:5px;line-height:1.45;}
+.streak-card{background:#f4f7f2;border-color:#e5ece4;}
+.milestone-note{font-size:10px;line-height:1.65;color:var(--muted);margin:12px 2px 0;}
+@media(max-width:380px){.milestone-grid{gap:7px}.milestone-card{padding:12px 10px}.milestone-value{font-size:22px}}
