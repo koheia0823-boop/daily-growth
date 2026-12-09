@@ -57,3 +57,14 @@
 button:disabled { cursor: not-allowed; opacity: .55; }
 .modal::backdrop { background: rgba(13, 24, 19, .58); }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+
+
+/* Monthly record history */
+.month-filter-panel{padding:15px 17px;margin-bottom:12px;}
+.month-filter-row{display:flex;align-items:center;justify-content:space-between;gap:12px;}
+.month-filter-row label{font-size:12px;font-weight:700;color:var(--muted);}
+.month-filter-row input{min-width:0;max-width:170px;border:1px solid var(--line);border-radius:10px;padding:9px 10px;background:#fbfcfa;color:var(--ink);font:inherit;font-size:14px;}
+.month-summary{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px;padding-top:11px;border-top:1px solid var(--line);}
+.month-summary strong{font-size:13px;color:var(--ink);}
+.month-summary span{font-size:11px;color:var(--muted);text-align:right;}
+@media(max-width:380px){.month-summary{align-items:flex-start;flex-direction:column;gap:4px}.month-summary span{text-align:left}}

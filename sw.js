@@ -1,4 +1,4 @@
-const CACHE = 'daily-growth-v8';
+const CACHE = 'daily-growth-v9';
 const FILES = ['./', './index.html', './styles.css', './app.js', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)).then(() => self.skipWaiting()));
